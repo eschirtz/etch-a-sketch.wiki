@@ -1,0 +1,1 @@
+The etch-a-sketch widget was created for the UW Madison CS 559 course. Requirements were to use the html canvas element.  
